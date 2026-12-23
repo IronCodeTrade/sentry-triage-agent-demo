@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+*.pyc
+submission-devto-EN.md
+tlumaczenie-i-instrukcja-PL.md

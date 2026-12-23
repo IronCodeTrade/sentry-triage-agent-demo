@@ -1,0 +1,9 @@
+tests/test_agent.py::test_v1_search_is_unbounded PASSED                  [ 12%]
+tests/test_agent.py::test_v2_search_is_compact_and_keeps_signal PASSED   [ 25%]
+tests/test_agent.py::test_v1_runbook_raises_v2_recovers PASSED           [ 37%]
+tests/test_agent.py::test_v2_empty_result_explains_itself PASSED         [ 50%]
+tests/test_agent.py::test_v2_schema_lists_runbook_names PASSED           [ 62%]
+tests/test_agent.py::test_agent_emits_gen_ai_spans[v1-1] PASSED          [ 75%]
+tests/test_agent.py::test_agent_emits_gen_ai_spans[v2-0] PASSED          [ 87%]
+tests/test_agent.py::test_v2_duplicate_served_from_cache PASSED          [100%]
+========================= 8 passed, 1 warning in 0.55s =========================

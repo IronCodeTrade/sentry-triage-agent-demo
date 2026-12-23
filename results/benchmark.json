@@ -1,0 +1,172 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "runs_per_version": 5,
+  "price_per_token": [
+    9e-08,
+    3.6e-07
+  ],
+  "per_version": {
+    "v1": {
+      "duration_s": 11.5,
+      "llm_calls": 4,
+      "input_tokens": 4056.2,
+      "output_tokens": 622.8,
+      "total_tokens": 4679,
+      "max_input_tokens_single_call": 2439.4,
+      "tool_calls": 3,
+      "tool_errors": 0,
+      "duplicate_tool_calls": 0,
+      "largest_tool_output_chars": 6957,
+      "median_duration_s": 11.46,
+      "root_cause_found": "5/5",
+      "mean_cost_usd": 0.000589
+    },
+    "v2": {
+      "duration_s": 7.3,
+      "llm_calls": 3,
+      "input_tokens": 1595.8,
+      "output_tokens": 493.4,
+      "total_tokens": 2089.2,
+      "max_input_tokens_single_call": 703.6,
+      "tool_calls": 2,
+      "tool_errors": 0,
+      "duplicate_tool_calls": 0,
+      "largest_tool_output_chars": 852.4,
+      "median_duration_s": 7.19,
+      "root_cause_found": "5/5",
+      "mean_cost_usd": 0.000321
+    }
+  },
+  "runs": [
+    {
+      "name": "invoke_agent triage-v1",
+      "duration_s": 14.33,
+      "llm_calls": 4,
+      "input_tokens": 3626,
+      "output_tokens": 602,
+      "total_tokens": 4228,
+      "max_input_tokens_single_call": 2567,
+      "tool_calls": 3,
+      "tool_errors": 0,
+      "duplicate_tool_calls": 0,
+      "largest_tool_output_chars": 7398
+    },
+    {
+      "name": "invoke_agent triage-v1",
+      "duration_s": 7.74,
+      "llm_calls": 3,
+      "input_tokens": 3831,
+      "output_tokens": 415,
+      "total_tokens": 4246,
+      "max_input_tokens_single_call": 1838,
+      "tool_calls": 2,
+      "tool_errors": 0,
+      "duplicate_tool_calls": 0,
+      "largest_tool_output_chars": 4997
+    },
+    {
+      "name": "invoke_agent triage-v1",
+      "duration_s": 10.86,
+      "llm_calls": 5,
+      "input_tokens": 5550,
+      "output_tokens": 756,
+      "total_tokens": 6306,
+      "max_input_tokens_single_call": 4030,
+      "tool_calls": 4,
+      "tool_errors": 0,
+      "duplicate_tool_calls": 0,
+      "largest_tool_output_chars": 12396
+    },
+    {
+      "name": "invoke_agent triage-v1",
+      "duration_s": 12.95,
+      "llm_calls": 5,
+      "input_tokens": 3443,
+      "output_tokens": 781,
+      "total_tokens": 4224,
+      "max_input_tokens_single_call": 1924,
+      "tool_calls": 4,
+      "tool_errors": 0,
+      "duplicate_tool_calls": 0,
+      "largest_tool_output_chars": 4997
+    },
+    {
+      "name": "invoke_agent triage-v1",
+      "duration_s": 11.46,
+      "llm_calls": 3,
+      "input_tokens": 3831,
+      "output_tokens": 560,
+      "total_tokens": 4391,
+      "max_input_tokens_single_call": 1838,
+      "tool_calls": 2,
+      "tool_errors": 0,
+      "duplicate_tool_calls": 0,
+      "largest_tool_output_chars": 4997
+    },
+    {
+      "name": "invoke_agent triage-v2",
+      "duration_s": 8.91,
+      "llm_calls": 3,
+      "input_tokens": 1547,
+      "output_tokens": 561,
+      "total_tokens": 2108,
+      "max_input_tokens_single_call": 680,
+      "tool_calls": 2,
+      "tool_errors": 0,
+      "duplicate_tool_calls": 0,
+      "largest_tool_output_chars": 754
+    },
+    {
+      "name": "invoke_agent triage-v2",
+      "duration_s": 7.19,
+      "llm_calls": 3,
+      "input_tokens": 1679,
+      "output_tokens": 494,
+      "total_tokens": 2173,
+      "max_input_tokens_single_call": 746,
+      "tool_calls": 2,
+      "tool_errors": 0,
+      "duplicate_tool_calls": 0,
+      "largest_tool_output_chars": 1000
+    },
+    {
+      "name": "invoke_agent triage-v2",
+      "duration_s": 5.97,
+      "llm_calls": 3,
+      "input_tokens": 1659,
+      "output_tokens": 449,
+      "total_tokens": 2108,
+      "max_input_tokens_single_call": 732,
+      "tool_calls": 2,
+      "tool_errors": 0,
+      "duplicate_tool_calls": 0,
+      "largest_tool_output_chars": 1000
+    },
+    {
+      "name": "invoke_agent triage-v2",
+      "duration_s": 5.76,
+      "llm_calls": 3,
+      "input_tokens": 1547,
+      "output_tokens": 467,
+      "total_tokens": 2014,
+      "max_input_tokens_single_call": 680,
+      "tool_calls": 2,
+      "tool_errors": 0,
+      "duplicate_tool_calls": 0,
+      "largest_tool_output_chars": 754
+    },
+    {
+      "name": "invoke_agent triage-v2",
+      "duration_s": 8.62,
+      "llm_calls": 3,
+      "input_tokens": 1547,
+      "output_tokens": 496,
+      "total_tokens": 2043,
+      "max_input_tokens_single_call": 680,
+      "tool_calls": 2,
+      "tool_errors": 0,
+      "duplicate_tool_calls": 0,
+      "largest_tool_output_chars": 754
+    }
+  ]
+}
